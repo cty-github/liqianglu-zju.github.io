@@ -122,7 +122,7 @@ author_profile: true
 
 **2025**
 
-[J15] **Liqiang Lu**, Tianyao Chu\*, Siwei Tan, Jingwen Leng, Fangxin Liu, Congliang Lang, Yifan Guo, Jianwei Yin\*: HeteroQNN: Enabling Distributed QNN under Heterogeneous Quantum Devices. **TCAD** 2025
+[J15] **Liqiang Lu**, Tianyao Chu\*, Siwei Tan, Jingwen Leng, Fangxin Liu, Congliang Lang, Yifan Guo, Jianwei Yin\*: HeteroQNN: Enabling Distributed QNN under Heterogeneous Quantum Devices. **TCAD** 2025, 45(2): 1007-1020 [Download](https://liqianglu-zju.github.io/files/journal/2025/TCAD_2025_HeteroQNN.pdf)
 
 [J14] Debin Xiang, **Liqiang Lu**\*, Siwei Tan, Xinghui Jia, Zhe Zhou, Guangyu Sun, Mingshuai Chen, Jianwei Yin\*: AdaptDQC: Adaptive Distributed Quantum Computing with Quantitative Performance Analysis. **TC** 2025, 74(10): 3277-3290 [Download](https://liqianglu-zju.github.io/files/journal/2025/TC_2025_AdaptDQC.pdf)
 
