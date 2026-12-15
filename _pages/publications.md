@@ -8,17 +8,39 @@ author_profile: true
 ## Conference Papers
 (* denotes correspounding author.)
 
+
+
+**2027**
+
+[C44] Kaiwen Zhou, **Liqiang Lu**\*, Debin Xiang, Chengjie Jia, Jianwei Yin: ResQEC: A General Framework for Parallel and Accurate qLDPC Decoding with Residual Block. **HPCA** 2027.
+
+[C43] **Liqiang Lu**, Chenning Tao, Xiaoyi Zhou, Nanxu Zhou, Jianwei Yin\*: Sharingan: Efficient qLDPC Decoding for Atom Loss via Prior Amplification and Resolution. **HPCA** 2027.
+
+[C42] Haomin Li, Fangxin Liu, Bowen Zhu, Jingtao Chen, Zongwu Wang, Chenyang Guan, Zhuoran Song, Yu Feng, **Liqiang Lu**,  Li Jiang, Haibing Guan: REACT: Exploring Ockham's Razor for Efficient and Accurate 3DGS Compression with GPU-Native Video and Texture Components. **HPCA** 2027.
+
+
+
 **2026**
 
-[C36] Hanyu Zhang#, Fangxu Guo#, **Liqiang Lu**\*, Long Wang, Yunfei Du, Zhe Wang, Jinghan Zhang, Jie Zhang, Chenli Xue, Chengpeng Wu, Ziyi Zhang, Yun Liang, Size Zheng\*, Jianwei Yin: TENET-v2: Applying Relation-centric Notation to Model and Optimize Data Swizzle in the Cache of Modern NPU. **HPCA** 2026. (#These authors contributed equally.)
+[C41] **Liqiang Lu**, Debin Xiang, Kaiwen Zhou, Boyu Jin, Chenning Tao, Wuwei Tian, Anbangwu, Fangxin Liu, Jingwen Leng, Minyi Guo, Jianwei Yin\*: TensorMLD: A Tensorized and Compressed qLDPC Maximum-Likelihood Decoder for Accurate and Fast Detection of the Most Likely Logical Error. **MICRO** 2026.
 
-[C35] Haomin Li, Yue Liang, Fangxin Liu, Bowen Zhu, Zongwu Wang, Yu Feng, **Liqiang Lu**, Li Jiang, Haibing Guan: ORANGE: Exploring Ockham's Razor for Neural Rendering by Accelerating 3DGS on NPUs with GEMM-Friendly Blending and Balanced Workloads. **HPCA** 2026. 
+[C40] Chenning Tao, Xiaoyi Zhou, **Liqiang Lu**\*, Jianwei Yin\*: Tenkai: Accurate Syndrome Extraction Circuit Design and Shadow-Guided Decoding for Tackling Atom Loss on Surface Code. **MICRO** 2026.
 
-[C34] Anbang Wu, **Liqiang Lu**, Jianwei Yin, Jingwen Leng, Minyi Guo: CLINE: Improving Control Flow Compilation of Quantum Programs with Control Line Encoding. **HPCA** 2026.
+[C39] Zongwu Wang, Zhongyi Tang, Fangxin Liu, Shiyuan Huang, Chenyang Guan, Haomin Li, Gang Li, **Liqiang Lu**, Mingyu Gao, Li Jiang, Haibing Guan: ULTRA: Bridging the VQ Gap in Anisotropic LLM Quantization via a Unified LUT-Based TRansformer Architecture. **MICRO** 2026.
+
+[C38] Size Zheng\*, Xuegui Zheng, Hanshi Sun, Qi Hou, Wenlei Bao, Shiyu Li, Haojie Duanmu, Jin Fang, Chenli Xue, Chenhui Huang, Yuanqiang Liu, Renze Chen, Ningxin Zheng, Dongyang Wang, Li-Wen Chang, **Liqiang Lu**, Yun Liang, Jidong Zhai, Xin Liu: DITRON: Distributed Multi-level Tiling Compiler for Parallel Tensor Programs. **ICML** 2026. [Download](https://liqianglu-zju.github.io/files/conference/2026/ICML_2026_DITRON.pdf)
+
+[C37] Zhongyi Wang#, Tengjie Lin#, Mingshuai Chen\*, Haokun Li, Mingqi Yang, Xiao Yi, Shengchao Qin, Yixing Luo, Xiaofeng Li, Bin Gu, **Liqiang Lu**, Jianwei Yin: A Tale of 1001 LoC: Potential Runtime Error-Guided Specification Synthesis for Verifying Large-Scale Programs. **OOPSLA** 2026. (#These authors contributed equally.) [Download](https://liqianglu-zju.github.io/files/conference/2026/OOPSLA_2026_A_Tale_of_1001_LoC.pdf)
+
+[C36] Hanyu Zhang#, Fangxu Guo#, **Liqiang Lu**\*, Long Wang, Yunfei Du, Zhe Wang, Jinghan Zhang, Jie Zhang, Chenli Xue, Chengpeng Wu, Ziyi Zhang, Yun Liang, Size Zheng\*, Jianwei Yin: TENET-v2: Applying Relation-centric Notation to Model and Optimize Data Swizzle in the Cache of Modern NPU. **HPCA** 2026. (#These authors contributed equally.) [Download](https://liqianglu-zju.github.io/files/conference/2026/HPCA_2026_TENET-v2.pdf)
+
+[C35] Haomin Li, Yue Liang, Fangxin Liu, Bowen Zhu, Zongwu Wang, Yu Feng, **Liqiang Lu**, Li Jiang, Haibing Guan: ORANGE: Exploring Ockham's Razor for Neural Rendering by Accelerating 3DGS on NPUs with GEMM-Friendly Blending and Balanced Workloads. **HPCA** 2026. [Download](https://liqianglu-zju.github.io/files/conference/2026/HPCA_2026_ORANGE.pdf)
+
+[C34] Anbang Wu, **Liqiang Lu**, Jianwei Yin, Jingwen Leng, Minyi Guo: CLINE: Improving Control Flow Compilation of Quantum Programs with Control Line Encoding. **HPCA** 2026. [Download](https://liqianglu-zju.github.io/files/conference/2026/HPCA_2026_CLINE.pdf)
 
 **2025**
 
-[C33] Fu Teng#, Miao Pan#, Xuhong Zhang\*, Zhezhi He\*, Yiyao Yang, Xinyi Chai, Mengnan Qi, **Liqiang Lu**, Jianwei Yin: VERIRL: Boosting the LLM-based Verilog Code Generation via Reinforcement Learning. **ICCAD** 2025. (#These authors contributed equally.)
+[C33] Fu Teng#, Miao Pan#, Xuhong Zhang\*, Zhezhi He\*, Yiyao Yang, Xinyi Chai, Mengnan Qi, **Liqiang Lu**, Jianwei Yin: VeriRL: Boosting the LLM-based Verilog Code Generation via Reinforcement Learning. **ICCAD** 2025. (#These authors contributed equally.) [Download](https://liqianglu-zju.github.io/files/conference/2025/ICCAD_2025_VeriRL.pdf)
 
 [C32] Wuwei Tian, **Liqiang Lu**\*, Siwei Tan, Shiyu Li, Hengyi Li, Tianyao Chu, Xuhong Zhang, Mingshuai Chen, Jianwei Yin\*: YOUTIAO: Hybrid Multiplexing with Dynamic Qubit Grouping for Low-cost and Scalable Quantum Wiring. **MICRO** 2025. [Download](https://liqianglu-zju.github.io/files/conference/2025/MICRO_2025_YOUTIAO.pdf)
 
@@ -120,9 +142,23 @@ author_profile: true
 ## Journal Publications
 (* denotes correspounding author.)
 
-**2025**
+**2027**
 
-[J15] **Liqiang Lu**, Tianyao Chu\*, Siwei Tan, Jingwen Leng, Fangxin Liu, Congliang Lang, Yifan Guo, Jianwei Yin\*: HeteroQNN: Enabling Distributed QNN under Heterogeneous Quantum Devices. **TCAD** 2025
+[J18] Tianyao Chu#, Chenli Xue#, Huaijun Ke, Tianze Zhu, Wuwei Tian, Jie Zhang\*, **Liqiang Lu**\*, Jianwei Yin\*: Sensate: RL-assisted Optimization of Quantum Chiplet under Network-on-Chip with Perfect State Transfer. **npj Quantum Information** 2027 (#These authors contributed equally.)
+
+
+
+**2026**
+
+[J17] Fanhao Shen, Yujie Ji, Debin Xiang, Yanzhe Wang, Ke Wang, Chuanyu Zhang, Aosai Zhang, Yiren Zou, Yu Gao, Zhengyi Cui, Gongyu Liu, Jianan Yang, Yihang Han, Jinfeng Deng, Anbang Wang, Zhihong Zhang, Hekang Li, Qiujiang Guo, Pengfei Zhang, Chao Song\*, **Liqiang Lu**\*, Zhen Wang\*, Jianwei Yin\*: A bucket-brigade quantum random access memory. **Nature Physics** 2026, 22: 745–750 [Download](https://liqianglu-zju.github.io/files/journal/2026/Nature_Physics_2026_QRAM.pdf)
+
+[J16] Jianwei Yin, Zi-Rong Chen, Shun Peng, Hao-Chen Luo, Chenning Tao, Siwei Tan\*, **Liqiang Lu**\*: A review of quantum computing systems and software. **JCST** 2026, 41: 147–169 [Download](https://liqianglu-zju.github.io/files/journal/2026/JCST_2026_Review.pdf)
+
+[J15] **Liqiang Lu**, Tianyao Chu\*, Siwei Tan, Jingwen Leng, Fangxin Liu, Congliang Lang, Yifan Guo, Jianwei Yin\*: HeteroQNN: Enabling Distributed QNN under Heterogeneous Quantum Devices. **TCAD** 2026, 45(2): 1007-1020 [Download](https://liqianglu-zju.github.io/files/journal/2026/TCAD_2026_HeteroQNN.pdf)
+
+
+
+**2025**
 
 [J14] Debin Xiang, **Liqiang Lu**\*, Siwei Tan, Xinghui Jia, Zhe Zhou, Guangyu Sun, Mingshuai Chen, Jianwei Yin\*: AdaptDQC: Adaptive Distributed Quantum Computing with Quantitative Performance Analysis. **TC** 2025, 74(10): 3277-3290 [Download](https://liqianglu-zju.github.io/files/journal/2025/TC_2025_AdaptDQC.pdf)
 

@@ -5,6 +5,16 @@ permalink: /news/
 author_profile: true
 ---
 
+## 2026
+- **Dec 2026:** One paper is accepted to **npj Quantum Information**. Congratulations to Tianyao.
+- **Dec 2026:** Debin’s project “Towards Accurate Decoding and Real-Time Accelerator Design for Fault-Tolerant Quantum Computing” is funded for doctoral student from National Natural Science Foundation of China (国自然基金委博士生项目). Congratulations to Debin.
+- **Nov 2026:** Our company **EX Origin Quantum Co., Ltd (杭州指数起源量子科技有限公司)** has been founded.
+- **Nov 2026:** I was inducted into the **MICRO Hall of Fame**.
+- **Oct 2026:** Three papers are accepted to **HPCA’27**. Congratulations to Kaiwen and Chenning. Thanks to the co-author of the paper, Prof. Fangxin Liu.
+- **Jul 2026:** Three papers are accepted to **MICRO’26**. Congratulations to Debin and Chenning. Thanks to the co-author of the paper, Prof. Fangxin Liu.
+- **Jun 2026:** Our ISCA 2026 tutorial “**Janus 4.0: Quantum-classical Heterogeneous Architecture and Flexible Scheduling**” has been held on June 28. This is the [link](https://janusq.github.io/ISCA_2026_Tutorial/home) to our tutorial.
+- **Feb 2026:** One paper is accepted to **Nature Physics**. Congratulations to Debin. Thanks to the two co-authors of the paper, Prof. Chao Song and Prof. Zhen Wang.
+
 ## 2025
 - **Dec 2025:** Wuwei successfully defended his doctoral thesis titled “Software–Hardware Co-Optimization Methods for Quantum Computing Control Systems”. **He will stay in School of Software and Technology of Zhejiang University as a tenure-track assistant professor. Congratulations!**
 - **Nov 2025:** Three papers are accepted to **HPCA’26**. Congratulations to Hanyu and Fangxu. Thanks to the two co-authors of the paper, Prof. Fangxin Liu and Prof. Anbang Wu.
@@ -27,7 +37,7 @@ author_profile: true
 - **Oct 2024:** Invited to give a talk of “A Framework for Analyzing Quantum Circuit by Extracting Contextual and Topological Features” at China National Computer Congress (CNCC).
 - **Oct 2024:** Our tutorial proposal “**Janus 3.0: A Software Framework for Analyzing, Optimizing, Verifying, and Implementing Quantum Circuit**” is accepted to **HPCA’25**. Welcome to attend! We will update the link soon.
 - **Sep 2024:** Siwei Tan successfully defended his doctoral thesis titled “Optimization Theory and Key Technique for Quantum Computing Software System”. Siwei wins the excellent Ph.D thesis award of Zhejiang University. He will stay in Zhejiang University as a tenure-track assistant professor. Congratulations!
-- **Sep 2024:** Hengrui’s project “Studying the QEC for quantum neural networks” is funded for undergraduate from National Natural Science Foundation of China (第二届国自然基金委本科生项目). Congratulations to Hengrui.
+- **Sep 2024:** Hengrui’s project “Studying the QEC for Quantum Neural Networks” is funded for undergraduate from National Natural Science Foundation of China (第二届国自然基金委本科生项目). Congratulations to Hengrui.
 - **Sep 2024:** One paper is accepted to **TCAD’24**. Congratulations to Tingting.
 - **Aug 2024:** Invited to give a talk of “Full-stack quantum computer architecture: JanusQ 1.0” at CCF Quantum Computing Conference (CQCC).
 - **Jul 2024:** Invited to give a talk of “From tensor computing to quantum computing” at College of Engineering, Peking University.
