@@ -8,7 +8,7 @@ author_profile: true
 ## 2026
 - **Dec 2026:** One paper is accepted to **npj Quantum Information**. Congratulations to Tianyao.
 - **Dec 2026:** Debin’s project “Towards Accurate Decoding and Real-Time Accelerator Design for Fault-Tolerant Quantum Computing” is funded for doctoral student from National Natural Science Foundation of China (国自然基金委博士生项目). Congratulations to Debin.
-- **Nov 2026:** Our company **EX Origin Quantum Co., Ltd (杭州指数起源量子科技有限公司)** has been founded.
+- **Nov 2026:** Our company **ExOrigin Quantum Co., Ltd (杭州指数起源量子科技有限公司)** has been founded.
 - **Nov 2026:** I was inducted into the **MICRO Hall of Fame**.
 - **Oct 2026:** Three papers are accepted to **HPCA’27**. Congratulations to Kaiwen and Chenning. Thanks to the co-author of the paper, Prof. Fangxin Liu.
 - **Jul 2026:** Three papers are accepted to **MICRO’26**. Congratulations to Debin and Chenning. Thanks to the co-author of the paper, Prof. Fangxin Liu.
